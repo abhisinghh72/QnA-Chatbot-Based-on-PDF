@@ -18,3 +18,5 @@ duckdb
 pandas
 openai
 langchain-groq
+streamlit
+torchvision
